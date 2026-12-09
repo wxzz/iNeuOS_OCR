@@ -7,8 +7,8 @@
 - 支持手写、拍照、盖章、多栏、表格、公式混排
 - 三种工作模式（文字识别、表格识别、排版识别），输出直接能用，不用再手工重排
 
-- 下载地址：iNeuOS_OCR文档转换器 v1.1.rar
-链接: https://pan.baidu.com/s/1NYkFw1p9cG6BwxXRZC88Cg?pwd=qygg 提取码: qygg
+- 下载地址：通过网盘分享的文件：iNeuOS_OCR
+链接: https://pan.baidu.com/s/1DePQqJNS9JOzXb_PPM5evA?pwd=vwsv 提取码: vwsv
 
 ![alt text](images/0.界面.jpg)
 ---
